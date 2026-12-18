@@ -3,6 +3,7 @@ import * as categoriesApi from "../api/categories";
 import * as productsApi from "../api/products";
 import ProductGrid from "../components/ProductGrid";
 import { PageFade, Reveal } from "../components/Reveal";
+import BackButton from "../components/BackButton";
 
 // A real unisex category now (gender: UNISEX, slug "unisex-winter") -- not
 // gender-split, and already excluded from the Men/Women category listings
@@ -30,6 +31,7 @@ export default function Winter() {
   return (
     <PageFade>
       <div className="mx-auto max-w-[1440px] px-5 py-14 md:px-10">
+        <BackButton fallback="/" className="mb-6" />
         <Reveal>
           <p className="label-xs text-accent">Season</p>
           <h1 className="mt-4 max-w-3xl text-[clamp(2.2rem,4.6vw,3.6rem)] leading-[1.06]">Winter</h1>
