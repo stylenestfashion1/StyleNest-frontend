@@ -27,6 +27,7 @@ const EMPTY = {
   fabric: "",
   careInstructions: "",
   hsnCode: "",
+  barcode: "",
   // Admin-only internal identification code. Never present on
   // productQuery's response (see getProductJeansCode below for why) --
   // loaded separately and merged in once it arrives.
@@ -124,6 +125,7 @@ export default function AdminProductForm() {
         fabric: p.fabric ?? "",
         careInstructions: p.careInstructions ?? "",
         hsnCode: p.hsnCode ?? "",
+        barcode: p.barcode ?? "",
         jeansCode: "",
         featured: p.featured ?? false,
         trending: p.trending ?? false,
@@ -180,6 +182,7 @@ export default function AdminProductForm() {
         categoryId: Number(form.categoryId),
         slug: form.slug.trim() !== "" ? form.slug.trim() : null,
         hsnCode: form.hsnCode !== "" ? form.hsnCode : null,
+        barcode: form.barcode !== "" ? form.barcode : null,
         jeansCode: form.jeansCode.trim() !== "" ? form.jeansCode.trim() : null,
         shippingWeightGrams: form.shippingWeightGrams !== "" ? Number(form.shippingWeightGrams) : null,
         packageLengthCm: form.packageLengthCm !== "" ? Number(form.packageLengthCm) : null,
@@ -435,6 +438,7 @@ export default function AdminProductForm() {
 
         <Field label="Fabric" value={form.fabric} onChange={(v) => setForm((f) => ({ ...f, fabric: v }))} />
         <Field label="HSN/SAC Code" value={form.hsnCode} onChange={(v) => setForm((f) => ({ ...f, hsnCode: v }))} />
+        <Field label="Barcode" value={form.barcode} onChange={(v) => setForm((f) => ({ ...f, barcode: v }))} />
         <div className="block">
           <Field
             label="Jeans Code"

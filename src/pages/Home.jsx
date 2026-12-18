@@ -37,9 +37,9 @@ const CATEGORY_CHIPS = [
     position: "50% 0%",
   },
   {
-    name: "Dresses",
+    name: "One Piece",
     to: "/women/one-piece",
-    image: "https://api.stylenestfashion.com/uploads/products/1f5ac2d9-76b1-49b0-8176-fa16c8daa36e.jpg",
+    image: "https://api.stylenestfashion.com/uploads/products/a4fb29e2-c8f7-488f-8577-74dce7be8878.jpg",
     position: "50% 0%",
   },
   {
@@ -61,8 +61,14 @@ const CATEGORY_CHIPS = [
     position: "50% 65%", // Perfectly shows the white wide-leg jeans!
   },
   {
-    name: "Palazzo & Skirts",
+    name: "Palazzo",
     to: "/women/palazzo",
+    image: "https://api.stylenestfashion.com/uploads/products/862b5bc2-732e-4a3a-a45f-140c5fcb4b83.jpg",
+    position: "50% 65%",
+  },
+  {
+    name: "Skirts",
+    to: "/women/skirts",
     image: "https://api.stylenestfashion.com/uploads/products/f90e0d71-21f9-4d8f-92ed-accfcfea8072.jpg",
     position: "50% 65%", // Perfectly shows the flared boho skirt!
   },
@@ -94,6 +100,12 @@ const CATEGORY_CHIPS = [
     name: "Women's Tees",
     to: "/women/t-shirts",
     image: "https://api.stylenestfashion.com/uploads/products/16240e1a-09e3-4e60-bd90-89e48ab53372.jpg",
+    position: "50% 0%",
+  },
+  {
+    name: "Winter",
+    to: "/winter",
+    image: "https://api.stylenestfashion.com/uploads/products/5b98cda2-b063-4bca-b56c-65f361d33ef3.jpg",
     position: "50% 0%",
   }
 ];
